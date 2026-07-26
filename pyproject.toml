@@ -1,0 +1,55 @@
+[project]
+name = "gangdunzhijian"
+version = "1.0.0"
+description = "钢盾智检 — 钢材表面微小缺陷全域智能质检系统"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "ultralytics>=8.2.0",
+    "opencv-python>=4.8.0",
+    "PyQt5>=5.15.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "pandas>=2.1.0",
+    "openpyxl>=3.1.0",
+    "scipy>=1.11.0",
+    "tqdm>=4.66.0",
+    "pillow>=10.1.0",
+]
+
+[project.scripts]
+gangdunzhijian = "gui.run_gui:main"
+
+[tool.pylint.main]
+# 比赛项目，忽略风格噪音，只关注真正错误
+ignore-paths = [".*cache.*", "__pycache__"]
+
+[tool.pylint."messages control"]
+disable = [
+    # Error 误报 — pylint 无法正确解析 cv2/PIL/torch 的动态成员
+    "E1101",  # no-member (PIL.Image.BILINEAR, cv2.cvtColor 等运行时存在)
+    "E0401",  # import-error (cfg.py 在父目录，运行时可解析)
+
+    # Warning 风格 — 比赛项目非生产代码
+    "W0718",  # broad-exception-caught
+    "W1309",  # f-string-without-interpolation
+    "W0621",  # redefined-outer-name
+    "W0404",  # reimported
+    "W0613",  # unused-argument
+    "W0622",  # redefined-builtin
+    "W1514",  # unspecified-encoding
+    "W0611",  # unused-import
+
+    # Convention — 纯风格建议
+    "C0413",  # wrong-import-position
+    "C0116",  # missing-function-docstring
+    "C0415",  # import-outside-toplevel
+    "C0301",  # line-too-long
+    "C0321",  # multiple-statements
+    "C0200",  # consider-using-enumerate
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

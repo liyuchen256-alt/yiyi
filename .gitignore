@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 日志
+log/
+*.log
+
+# 模型权重（太大，>100MB GitHub限制）
+model/weight/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# 训练产物
+runs/
+
+# 数据集（太大）
+数据集/
+训练图片/
+dataset/raw_data/
+dataset/steel_clean/
+dataset/neu_extra/
+dataset/synthetic_data/
+dataset/coco_annotations/
+dataset/steel_train_data.zip
+dataset/*.zip
+
+# 输出图片和中间产物（太大）
+output/all_labels/
+output/annotated_check/
+output/battery_results/
+output/charts/
+output/final_check/
+output/gradcam/
+output/heatmap/
+output/inclusion_samples/
+output/label_check/
+output/label_review/
+output/ppt_plots/
+output/sd_samples/
+output/steel_samples/
+output/suspicious_check/
+output/20张原图/
+output/20张实测图/
+output/d1_mshsam_result.json
+output/domain_adaptation_result.json
+output/prompt4_results.json
+output/auto_log.json
+output/full_queue_log.json
+output/anomaly_detection_result.json
+output/test_hik_fix.jpg
+output/test_hik_frame.jpg
+
+# Office 临时文件
+~$*
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 文档 & PPT
+*.pptx
+*.pdf
+*.docx
+*.doc
+output/
+
+# exe（GUI打包产物，体积大）
+GangDunZhiJian.exe
