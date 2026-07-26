@@ -70,7 +70,7 @@ CLASS_NAMES = [
     "rolled_in_scale",  # 4 — 氧化皮
     "scratches",        # 5 — 划痕
 ]
-NUM_CLASSES = len(CLASS_NAMES)  # =3
+NUM_CLASSES = len(CLASS_NAMES)  # =6
 
 
 TRAIN_RATIO = 0.7   # 训练集占比
