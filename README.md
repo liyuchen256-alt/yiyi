@@ -12,7 +12,7 @@ python test/check_all.py               # 19/19 自检
 python train_v2.py --baseline          # 训练基线
 ```
 
-## 缺陷类别（5 类）
+## 缺陷类别（6 类）
 
 crazing（龟裂）、inclusion（夹杂）、patches（斑块）、pitted_surface（麻点）、rolled_in_scale（氧化皮）、scratches（划痕）
 
